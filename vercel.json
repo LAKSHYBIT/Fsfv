@@ -1,0 +1,13 @@
+// vercel.json
+{
+  "rewrites": [
+    {
+      "source": "/help",
+      "destination": " https://www.chatbase.co/uDfmZ7GzL6MFKYY64zAjd/help"
+    },
+    {
+      "source": "/help/:path*",
+      "destination": "https://www.chatbase.co/uDfmZ7GzL6MFKYY64zAjd/help"
+    }
+  ]
+}
